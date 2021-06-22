@@ -126,6 +126,7 @@ var
 에셋
 =============
 - 에셋 코드의 경우 에셋의 코딩 컨벤션을 따른다.
+
 - 에셋에서 수정된 코드일 경우 주석으로 Customized Code, Customized Code End를 적어준다
 >예시
 ><pre><code>//Customized Code
